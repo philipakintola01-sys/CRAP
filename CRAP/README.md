@@ -143,7 +143,7 @@ C.R.A.P is local-first and deterministic by default.
 If optional AI narration is enabled in future versions, only minimum redacted context should be shared, and all narrative claims must stay grounded in evidence.
 
 ## SEO Keywords
-Local code analysis tool, deterministic code review CLI, evidence-based static analysis, Python TypeScript JavaScript code scanner, AI-assisted code review with citations, read-only developer tooling, CI code quality gate CLI.
+some stuff
 
 ## License
-Add your project license information here.
+not yet set 

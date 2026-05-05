@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crap-cli"
+version = "0.1.0"
+description = "C.R.A.P - Code Reader for Assisted Programming"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "CRAP Team" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+crap = "crap.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

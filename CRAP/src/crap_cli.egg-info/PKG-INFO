@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: crap-cli
+Version: 0.1.0
+Summary: C.R.A.P - Code Reader for Assisted Programming
+Author: CRAP Team
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+
+# C.R.A.P (Code Reader for Assisted Programming)
+Local-first, evidence-backed code explanations and review reports.
+
+## Install
+- `pipx install .` (recommended)
+- `pip install .`
+
+## Usage
+- `crap init`
+- `crap scan .`
+- `crap diff --base master`
+- `crap explain src/foo.py:10-40`
+- `crap findings --severity medium --group-by severity`
+- `crap check --fail-on high`
+- `crap doctor`
+
+## Privacy
+The tool is local-first and deterministic by default. Optional LLM behavior is not enabled in this version. If added later, only limited, redacted context should be shared.
+
+## Guarantees
+- Read-only analysis of source files.
+- Writes are restricted to output directory (`.crap/` by default).
+- `manifest.json` records scanned files and hashes.
